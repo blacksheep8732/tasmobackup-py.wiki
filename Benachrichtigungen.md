@@ -27,15 +27,15 @@ Unter **Einstellungen → Benachrichtigungen**:
 | Feld | Bedeutung |
 |---|---|
 | **Ziel-URL** | wohin gemeldet wird. Leer = nur Ereignisprotokoll |
-| **Format** | `ntfy / Gotify` (ntfy-Format) oder `JSON-Webhook` |
+| **Format** | `ntfy`, `Gotify` oder `JSON-Webhook` |
 | **Ab Stufe melden** | `Info`, `Warnung` oder `Fehler` (Standard: Warnung) |
 
-**Speichern & Testnachricht senden** speichert und schickt sofort eine Probenachricht; das Ergebnis erscheint oben auf der Seite.
+**Speichern & Testnachricht senden** speichert und schickt sofort eine Probenachricht; das Ergebnis erscheint oben auf der Seite. Lehnt das Ziel später eine Meldung ab, steht das im Log des Containers.
 
 ### ntfy
 
 - **Ziel-URL:** dein Topic, z. B. `https://ntfy.sh/mein-geheimes-topic` oder die Adresse deines eigenen ntfy-Servers
-- **Format:** `ntfy / Gotify`
+- **Format:** `ntfy`
 
 Die Nachricht kommt mit dem Titel „TasmoBackup: <Gerät>“, passender Priorität (Info 3, Warnung 4, Fehler 5) und einem Symbol an. Umlaute im Gerätenamen funktionieren.
 
@@ -44,12 +44,10 @@ Die Nachricht kommt mit dem Titel „TasmoBackup: <Gerät>“, passender Priorit
 
 ### Gotify
 
-Gotify versteht das ntfy-Format **nicht** (es verlangt ein Feld `message`) – trotz der Beschriftung im Auswahlfeld. So geht es:
-
 - **Ziel-URL:** `https://<dein-gotify>/message?token=<App-Token>`
-- **Format:** `JSON-Webhook`
+- **Format:** `Gotify`
 
-Die Meldung erscheint dann mit dem Namen deiner Gotify-App als Titel; der Gerätename steht in diesem Format allerdings nicht in der Nachricht.
+Die Meldung kommt mit dem Titel „TasmoBackup: <Gerät>“ und passender Priorität an (Info 2, Warnung 5, Fehler 8).
 
 ### JSON-Webhook
 

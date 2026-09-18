@@ -22,15 +22,14 @@ Outside Unraid, replace `TasmoBackup-py` with your container name and `99:100` w
 - **New IP?** A **Scan subnet** recognises the device by its MAC address and stores the new IP.
 - **Web password?** If the device has a password, it must have been entered when adding it – or be set as default in `TB_TASMOTA_USER` / `TB_TASMOTA_PASSWORD`.
 
-> [!NOTE]
-> The credentials of a device that has already been added currently cannot be changed afterwards. Workaround: download its backups, delete the device (this deletes its backups) and add it again with the right credentials.
+Change a device's credentials under **Edit → Credentials**. After saving, the app queries the device with them right away and tells you whether it answers.
 
 ## Device is online, but the backup fails
 
-Event log message: *device did not deliver a config*. The device answers but won't hand out its configuration – usually the credentials are wrong (see above).
+Event log message: *device did not deliver a config*. The device answers but won't hand out its configuration. Common causes:
 
-> [!IMPORTANT]
-> Tasmota only hands out its configuration in the web interface's **admin mode** (`WebServer 2`, the default). If a device runs `WebServer 1`, enter `WebServer 2` in the Tasmota **console**.
+- **Restricted web mode:** Tasmota only hands out its configuration in admin mode (`WebServer 2`, the default). A device running `WebServer 1` sends its start page instead of the file – the app detects this and does not store it as a backup. Fix: enter `WebServer 2` in the Tasmota **console**.
+- **Wrong credentials** (see above).
 
 ## Update stuck on "minimal"
 
@@ -68,4 +67,4 @@ In Unraid under **Docker → TasmoBackup-py → Logs** (or `docker logs TasmoBac
 
 ## Something else?
 
-Please open an [issue on GitHub](https://github.com/blacksheep8732/tasmobackup-py/issues) – with a description, the relevant log lines and the date of your last update.
+Please open an [issue on GitHub](https://github.com/blacksheep8732/tasmobackup-py/issues) – with the version (shown at the top of the interface next to "TasmoBackup" and in the first log line), a description and the relevant log lines.

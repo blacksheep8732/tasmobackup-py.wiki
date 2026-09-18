@@ -51,7 +51,9 @@ Die Liste aktualisiert sich alle 30 Sekunden von selbst. Oben siehst du die **ne
 
 ## Gerät bearbeiten
 
-Unter **Bearbeiten** änderst du den Namen. Ist **Name automatisch vom Gerät übernehmen** aktiv, wird er bei jedem Backup mit dem Namen aus dem Gerät überschrieben – nimm den Haken heraus, wenn du einen eigenen Namen behalten willst. Außerdem findest du dort den Zeitzonen-Abgleich (→ [Zeitzonen](Zeitzonen)).
+Unter **Bearbeiten** änderst du den Namen und die **Zugangsdaten** (Benutzer/Passwort der Weboberfläche des Geräts – das gespeicherte Passwort wird nie angezeigt; leer lassen = bleibt, Haken = löschen und Standard verwenden). Nach einer Änderung der Zugangsdaten fragt die App das Gerät sofort ab und meldet, ob es antwortet.
+
+Ist **Name automatisch vom Gerät übernehmen** aktiv, wird er bei jedem Backup mit dem Namen aus dem Gerät überschrieben – nimm den Haken heraus, wenn du einen eigenen Namen behalten willst. Außerdem findest du dort den Zeitzonen-Abgleich (→ [Zeitzonen](Zeitzonen)).
 
 ## Gerät löschen
 

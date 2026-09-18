@@ -25,15 +25,15 @@ Under **Settings → Notifications**:
 | Field | Meaning |
 |---|---|
 | **Target URL** | where to report to. Empty = event log only |
-| **Format** | `ntfy / Gotify` (ntfy format) or `JSON-Webhook` |
+| **Format** | `ntfy`, `Gotify` or `JSON-Webhook` |
 | **Notify from level** | `Info`, `Warning` or `Error` (default: Warning) |
 
-**Save & send test message** saves and immediately sends a probe message; the result appears at the top of the page.
+**Save & send test message** saves and immediately sends a probe message; the result appears at the top of the page. If the target later rejects a message, it is written to the container log.
 
 ### ntfy
 
 - **Target URL:** your topic, e.g. `https://ntfy.sh/my-secret-topic` or the address of your own ntfy server
-- **Format:** `ntfy / Gotify`
+- **Format:** `ntfy`
 
 The message arrives with the title "TasmoBackup: <device>", a matching priority (Info 3, Warning 4, Error 5) and an icon. Non-ASCII characters in device names work.
 
@@ -42,12 +42,10 @@ The message arrives with the title "TasmoBackup: <device>", a matching priority 
 
 ### Gotify
 
-Gotify does **not** understand the ntfy format (it requires a `message` field) – despite the label in the drop-down. Use:
-
 - **Target URL:** `https://<your-gotify>/message?token=<app token>`
-- **Format:** `JSON-Webhook`
+- **Format:** `Gotify`
 
-The message then shows your Gotify app's name as its title; in this format the device name is not part of the message text.
+The message arrives with the title "TasmoBackup: <device>" and a matching priority (Info 2, Warning 5, Error 8).
 
 ### JSON webhook
 

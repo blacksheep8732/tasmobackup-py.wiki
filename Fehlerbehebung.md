@@ -22,15 +22,14 @@ Ohne Unraid ersetzt du `TasmoBackup-py` durch deinen Containernamen und `99:100`
 - **Neue IP?** Ein **Subnetz scannen** erkennt das Gerät an der MAC-Adresse und trägt die neue IP ein.
 - **Web-Passwort?** Hat das Gerät ein Passwort, muss es beim Hinzufügen angegeben worden sein – oder als Standard in `TB_TASMOTA_USER` / `TB_TASMOTA_PASSWORD` stehen.
 
-> [!NOTE]
-> Die Zugangsdaten eines schon hinzugefügten Geräts lassen sich derzeit nicht nachträglich ändern. Umweg: Backups herunterladen, Gerät löschen (das löscht seine Backups) und mit den richtigen Zugangsdaten neu hinzufügen.
+Die Zugangsdaten eines Geräts änderst du unter **Bearbeiten → Zugangsdaten**. Nach dem Speichern fragt die App das Gerät sofort damit ab und meldet, ob es antwortet.
 
 ## Gerät ist online, aber das Backup schlägt fehl
 
-Meldung im Ereignisprotokoll: *device did not deliver a config*. Das Gerät antwortet, gibt die Konfiguration aber nicht heraus – meist fehlen die richtigen Zugangsdaten (siehe oben).
+Meldung im Ereignisprotokoll: *device did not deliver a config*. Das Gerät antwortet, gibt die Konfiguration aber nicht heraus. Häufige Ursachen:
 
-> [!IMPORTANT]
-> Tasmota gibt die Konfiguration nur im **Admin-Modus** der Weboberfläche heraus (`WebServer 2`, der Standard). Läuft ein Gerät mit `WebServer 1`, in der Tasmota-**Konsole** `WebServer 2` eingeben.
+- **Eingeschränkter Web-Modus:** Tasmota gibt die Konfiguration nur im Admin-Modus heraus (`WebServer 2`, der Standard). Läuft ein Gerät mit `WebServer 1`, schickt es statt der Datei seine Startseite – die App erkennt das und speichert sie nicht als Backup. Abhilfe: in der Tasmota-**Konsole** `WebServer 2` eingeben.
+- **Falsche Zugangsdaten** (siehe oben).
 
 ## Update hängt auf „minimal“
 
@@ -68,4 +67,4 @@ Im Unraid unter **Docker → TasmoBackup-py → Logs** (oder `docker logs TasmoB
 
 ## Anderes Problem?
 
-Bitte ein [Issue auf GitHub](https://github.com/blacksheep8732/tasmobackup-py/issues) anlegen – mit Beschreibung, den passenden Log-Zeilen und dem Datum deines letzten Updates.
+Bitte ein [Issue auf GitHub](https://github.com/blacksheep8732/tasmobackup-py/issues) anlegen – mit der Version (steht oben in der Oberfläche neben „TasmoBackup“ und in der ersten Log-Zeile), einer Beschreibung und den passenden Log-Zeilen.

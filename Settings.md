@@ -34,8 +34,8 @@ Every setting on the **Settings** page – with its default. Number fields are c
 
 | Field | Default | Meaning |
 |---|---|---|
-| **Target URL** | *(empty)* | ntfy topic or webhook; empty = event log only |
-| **Format** | `ntfy / Gotify` | ntfy format or `JSON-Webhook` (choose **JSON** for Gotify) |
+| **Target URL** | *(empty)* | ntfy topic, Gotify address or webhook; empty = event log only |
+| **Format** | `ntfy` | `ntfy`, `Gotify` or `JSON-Webhook` |
 | **Notify from level** | Warning | lower levels are not sent |
 | **Keep events (days)** | `30` | delete older event log entries, `0` = never |
 

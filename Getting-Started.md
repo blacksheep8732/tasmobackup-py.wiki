@@ -51,7 +51,9 @@ Above the list:
 
 ## Edit a device
 
-**Edit** lets you change the name. While **Auto-update name from device** is ticked, the name is overwritten from the device on every backup – untick it to keep your own name. The time zone sync is there too (→ [Time Zones](Time-Zones)).
+**Edit** lets you change the name and the **credentials** (user/password of the device's web interface – the stored password is never shown; leave empty = kept, tick = clear and use the default). After changing credentials the app queries the device right away and tells you whether it answers.
+
+While **Auto-update name from device** is ticked, the name is overwritten from the device on every backup – untick it to keep your own name. The time zone sync is there too (→ [Time Zones](Time-Zones)).
 
 ## Delete a device
 

@@ -34,8 +34,8 @@ Alle Einstellungen der Seite **Einstellungen** – mit Standardwert. Zahlenfelde
 
 | Feld | Standard | Bedeutung |
 |---|---|---|
-| **Ziel-URL** | *(leer)* | ntfy-Topic oder Webhook; leer = nur Ereignisprotokoll |
-| **Format** | `ntfy / Gotify` | ntfy-Format oder `JSON-Webhook` (für Gotify **JSON** wählen) |
+| **Ziel-URL** | *(leer)* | ntfy-Topic, Gotify-Adresse oder Webhook; leer = nur Ereignisprotokoll |
+| **Format** | `ntfy` | `ntfy`, `Gotify` oder `JSON-Webhook` |
 | **Ab Stufe melden** | Warnung | niedrigere Stufen werden nicht verschickt |
 | **Ereignisse aufbewahren (Tage)** | `30` | ältere Einträge im Ereignisprotokoll löschen, `0` = nie |
 
