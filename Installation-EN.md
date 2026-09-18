@@ -67,7 +67,7 @@ docker run -d --name tasmobackup-py -p 8259:8000 \
 | `TB_AUTH_ENABLED` | `true` | `false` disables the login – **only** sensible behind a proxy with its own authentication |
 | `PUID` / `PGID` | `1000` / `1000` | user/group the app runs as (Unraid template: `99` / `100`) |
 | `TZ` | – | time zone of the log output. The time zone shown in the interface is set under **Settings → Timezone**. |
-| `TB_DATABASE_URL` | *(SQLite in the data folder)* | optional MySQL/PostgreSQL, e.g. `mysql+pymysql://user:pass@host/db` |
+| `TB_DATABASE_URL` | *(SQLite in the data folder)* | a different database instead of SQLite. **Currently not usable with the prebuilt image** – the MySQL/PostgreSQL drivers are not included. Leave empty. |
 | `TB_CONCURRENCY` | `15` | how many devices are contacted in parallel |
 | `TB_HTTP_TIMEOUT` | `15` | seconds to wait for a device |
 
